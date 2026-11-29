@@ -92,6 +92,9 @@ button,input{font:inherit;color:inherit}
 .cap.two{white-space:normal;font-size:.9cqw;line-height:1.08}
 .t.s:has(.two) .ic{width:2cqw;height:2cqw}
 .t.s:has(.two){gap:.25cqw}
+.cap.three{font-size:.8cqw;line-height:1.02}
+.t.s:has(.three) .ic{width:1.6cqw;height:1.6cqw}
+.t.s:has(.three){gap:.15cqw;padding:.3cqw .2cqw}
 .big small{display:block;font-size:.78em}
 .fav{object-fit:contain;border-radius:.4cqw}
 .fb{width:2.3cqw;height:2.3cqw;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:1cqw;font-weight:700}
@@ -162,6 +165,8 @@ button,input{font:inherit;color:inherit}
   .cap{font-size:11.5px}
   .cap.fit{font-size:10px}
   .cap.two{font-size:10.5px}
+  .cap.three{font-size:10px}
+  .t.s:has(.three) .ic{width:20px;height:20px}
   .t.s:has(.two) .ic{width:23px;height:23px}
   body{background-attachment:scroll}
   .big{font-size:18px}
@@ -280,6 +285,8 @@ button,input{font:inherit;color:inherit}
     <symbol id="i-rayen" viewBox="0 0 48 48"><path d="M6 12c10 0 17 6 18 16-2 9-6 15-10 17C7 39 3 24 6 12z" fill="#2f6fd6"/><path d="M42 12c-10 0-17 6-18 16 2 9 6 15 10 17 7-6 11-21 8-33z" fill="#1d4fa8"/><path d="M24 28c-3-8-1-16 6-22 6 7 1 16-6 22z" fill="#4cc28a"/><circle cx="19" cy="11" r="4" fill="#93d36b"/></symbol>
   
     <symbol id="i-lab" viewBox="0 0 48 48"><path d="M10 6h14M30 6h10" stroke="#000" stroke-width="3" stroke-linecap="round"/><path d="M12 6v30a5 5 0 0 0 10 0V6" fill="none" stroke="#000" stroke-width="3"/><path d="M12 24h10v12a5 5 0 0 1-10 0z" fill="#000"/><path d="M32 6v30a5 5 0 0 0 10 0V6" fill="none" stroke="#000" stroke-width="3"/><path d="M32 18h10v18a5 5 0 0 1-10 0z" fill="#000"/><path d="M4 45h40" stroke="#000" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-team" viewBox="0 0 48 48" fill="none" stroke="#000" stroke-width="2.6" stroke-linejoin="round"><rect x="6" y="6" width="36" height="38" rx="2"/><path d="M17 3h14v7H17z" fill="#000"/><circle cx="17" cy="21" r="4"/><path d="M10 34c0-4.5 3-7 7-7s7 2.5 7 7"/><path d="M28 19h9M28 25h9M28 31h6M10 39h27"/></symbol>
+    <symbol id="i-agenda" viewBox="0 0 48 48" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="6" width="24" height="9" rx="1.5"/><rect x="18" y="20" width="24" height="9" rx="1.5"/><path d="M18 38h24"/><path d="M10 6c-4 0-4 4-4 6s0 6-3 6c3 0 3 4 3 6s0 6 4 6"/></symbol>
     <symbol id="i-mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
     <symbol id="s-apps" viewBox="0 0 24 24" fill="#fff"><rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.6"/></symbol>
     <symbol id="s-hosp" viewBox="0 0 24 24" fill="#fff"><path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16h-6v-4h-4v4z"/><path d="M11 6h2v2.5h2.5v2H13V13h-2v-2.5H8.5v-2H11z" fill="#155563"/></symbol>
@@ -351,8 +358,9 @@ button,input{font:inherit;color:inherit}
         <a class="t w2" href="https://drive.google.com/drive/folders/1DDZ4hBKfaiLzfcceaqOrzVUwdDuERBrd" title="Pacientes CEIF (carpeta)" data-k="pacientes carpeta ceif"><svg class="ic"><use href="#i-folder"/></svg><span class="lbl">Pacientes</span></a>
         <a class="t s" href="https://cmesapa-my.sharepoint.com/personal/marco_donoso_cmpuentealto_cl/_layouts/15/onedrive.aspx?csf=1&web=1&e=qzdqSf&CID=80d495ed%2D8f02%2D427d%2Da09d%2D93fd152ed6a1&id=%2Fpersonal%2Fmarco%5Fdonoso%5Fcmpuentealto%5Fcl%2FDocuments%2FPCI%20%28PLANES%20DE%20CUIDADO%20INTEGRAL%29&FolderCTID=0x0120001C19A6E1B19A7945BD39D8E611AF6657&view=0" title="PCI · Planes de Cuidado Integral" data-k="pci plan cuidado integral onedrive"><span class="big">PCI</span><span class="cap">Planes</span></a>
         <a class="t s" href="https://docs.google.com/document/d/1nRKoktTFIDMmOtkj_OADxF5eQlgLwKfm1pDz9NpV3t4/edit?tab=t.0" title="Recetas de controlados" data-k="recetas controlados psicotropicos estupefacientes farmacos medicamentos receta"><svg class="ic"><use href="#i-pills"/></svg><span class="cap two">Recetas de controlados</span></a>
-        <a class="t w2" href="https://docs.google.com/document/d/1Br_Vi4j6kiTLUf7fJsLGa2PQfGbJOFP1ZmM48fdYkYk/edit?tab=t.0" title="Formato de ingreso" data-k="formato ingreso plantilla"><svg class="ic"><use href="#i-chat"/></svg><span class="lbl">Formato<small>ingreso</small></span></a>
-        <a class="t s" href="https://drive.google.com/drive/folders/1Me5bz1-nZPiQ_iw2JGnQzrMK5ihazujA" title="Formatos (carpeta)" data-k="formatos plantillas"><svg class="ic"><use href="#i-pagedoc"/></svg><span class="cap">Formatos</span></a>
+        <a class="t s" href="https://docs.google.com/document/d/1Br_Vi4j6kiTLUf7fJsLGa2PQfGbJOFP1ZmM48fdYkYk/edit?tab=t.0" title="Formato de ingreso" data-k="formato ingreso plantilla"><svg class="ic"><use href="#i-chat"/></svg><span class="cap two">Formato ingreso</span></a>
+        <a class="t s" href="https://docs.google.com/document/d/12oUK1hwbpDOtp-Ttp5DeG9w969gmqHXz/edit" title="Informe General" data-k="informe general documento"><svg class="ic"><use href="#i-pagedoc"/></svg><span class="cap two">Informe General</span></a>
+        <a class="t s" href="https://drive.google.com/drive/folders/1Me5bz1-nZPiQ_iw2JGnQzrMK5ihazujA" title="Formatos general (carpeta)" data-k="formatos general plantillas"><svg class="ic"><use href="#i-doc"/></svg><span class="cap two">Formatos general</span></a>
         <a class="t s" href="https://docs.google.com/spreadsheets/d/1neVn74TlvdzN77jXS6uCIJWTvL6gzltwVEscelKqWmE/edit?gid=0#gid=0" title="IPD" data-k="ipd ges informe proceso diagnostico"><span class="big">IPD</span><span class="cap">Planilla</span></a>
         <a class="t s" href="https://docs.google.com/spreadsheets/d/1DjsVWzrroGIN0yWRCikVRKv6JK2daPWz/edit?gid=1511189274#gid=1511189274" title="Bio NET" data-k="bionet bio net"><span class="big">Bio NET</span><span class="cap">Planilla</span></a>
         <a class="t s c-hl" href="https://www.licencia.cl/sesiones/nueva" title="Licencia médica Imed" data-k="lm licencia medica imed"><span class="big">LM</span><span class="cap">Imed</span></a>
@@ -365,11 +373,13 @@ button,input{font:inherit;color:inherit}
     <div class="sh"><span class="bdg"><svg><use href="#s-heart"/></svg></span><h2 id="h-nova">Vida Nova</h2><span class="n"></span></div>
     <div class="grid g13">
       <a class="t w2" href="https://app.salutem.cl/login" title="Salutem" data-k="salutem ficha"><svg class="ic"><use href="#i-pluso"/></svg><span class="lbl">Salutem</span></a>
-      <a class="t w2" href="https://drive.google.com/drive/u/0/folders/1h68ZK-syJNVdx99RGz8EJPPcKq-zDMc_" title="Pacientes activos (carpeta)" data-k="activos pacientes carpeta"><svg class="ic"><use href="#i-search-folder"/></svg><span class="lbl">Activos</span></a>
-      <a class="t w2" href="https://docs.google.com/document/d/1cWVCr0z8g0QNjW6uOmvT1OZwl3QygJujLiRhyOkCRDk/edit?tab=t.0" title="Hacer preingreso" data-k="preingreso ingreso nuevo"><svg class="ic"><use href="#i-share"/></svg><span class="lbl">Hacer<small>preingreso</small></span></a>
+      <a class="t s" href="https://drive.google.com/drive/u/0/folders/1h68ZK-syJNVdx99RGz8EJPPcKq-zDMc_" title="Activos Patricio (carpeta)" data-k="activos patricio pacientes carpeta"><svg class="ic"><use href="#i-search-folder"/></svg><span class="cap two">Activos Patricio</span></a>
+      <a class="t s" href="https://docs.google.com/document/d/1cWVCr0z8g0QNjW6uOmvT1OZwl3QygJujLiRhyOkCRDk/edit?tab=t.0" title="Hacer preingreso" data-k="preingreso ingreso nuevo"><svg class="ic"><use href="#i-share"/></svg><span class="cap two">Hacer preingreso</span></a>
+      <a class="t s" href="https://drive.google.com/drive/folders/1wNZQoi3yBGrQ5sLD-bvd8ersOsuco_Yh" title="Activos Vigentes Equipo (carpeta)" data-k="activos vigentes equipo pacientes carpeta"><svg class="ic"><use href="#i-team"/></svg><span class="cap two three">Activos Vigentes Equipo</span></a>
+      <a class="t s" href="https://docs.google.com/document/d/1L3YM6yRODTwMCwMfiQO5hlMAuJmrAX0ODjMVYezpslY/edit?tab=t.0" title="Agenda" data-k="agenda horas citas"><svg class="ic"><use href="#i-agenda"/></svg><span class="cap">Agenda</span></a>
       <a class="t s" href="https://drive.google.com/drive/u/0/folders/1Ivw9igDxtn8HqFxjZkecdWKnQBn5mC90" title="Carpeta Vida Nova" data-k="carpeta vida nova"><svg class="ic"><use href="#i-folder"/></svg><span class="cap">Carpeta</span></a>
       <a class="t s" href="https://docs.google.com/document/d/1Q3c6-CQqlRwd7n1KVSm6dSHkVLswHWuj/edit" title="Orden de exámenes" data-k="orden examenes laboratorio solicitud analisis"><svg class="ic"><use href="#i-lab"/></svg><span class="cap two">Orden de exámenes</span></a>
-      <a class="t w2" href="https://docs.google.com/document/d/136TqMvMc-RqNqzs3I5z6CxVSG552AwFa/edit" title="Documento Vida Nova" data-k="documento"><svg class="ic"><use href="#i-docfill"/></svg><span class="lbl">Documento</span></a>
+      <a class="t w2" href="https://docs.google.com/document/d/136TqMvMc-RqNqzs3I5z6CxVSG552AwFa/edit" title="Generar documento" data-k="generar documento"><svg class="ic"><use href="#i-pagedoc"/></svg><span class="lbl">Generar<small>documento</small></span></a>
       <a class="t w2" href="https://prescripcion-receta.minsal.cl/auth/login" title="Receta electrónica MINSAL" data-k="receta prescripcion minsal medicamentos"><svg class="ic"><use href="#i-pills"/></svg><span class="lbl">Receta<small>MINSAL</small></span></a>
       <a class="t s" href="https://wlme.medipass.cl/WebPublic/" title="Licencia médica Medipass" data-k="lm licencia medica medipass"><span class="big">LM</span><span class="cap">Medipass</span></a>
     </div>
